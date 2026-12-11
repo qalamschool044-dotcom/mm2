@@ -24,3 +24,56 @@
     border-bottom: 2px solid #5454D4; 
     
 }
+.mm4{
+    max-width: 1200px;
+    margin: auto;
+    
+
+    
+}
+.mm5{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+    max-width: 1200px;
+    margin: auto;
+    margin-top: 100px;
+}
+.mm6{
+    font-family: sans-serif;
+font-weight: 600;
+font-size: 50px;
+   leading-trim: NONE;
+   line-height: 77px;
+   letter-spacing: -2.5px;
+   color: #19191B;
+
+}
+.mm7{
+font-family: sans-serif;
+font-weight: 400;
+font-size: 15px;
+leading-trim: NONE;
+line-height: 30px;
+letter-spacing: -0.63px;
+color: #696871;
+
+}
+.mm8{
+    width: 211;
+height: 60;
+angle: 0 deg;
+opacity: 1;
+border-radius: 10px;
+border: none;
+padding: 10px 30px;
+background-color: #5454D4;
+color: white;
+}
+
+
+
+
+
+
+
