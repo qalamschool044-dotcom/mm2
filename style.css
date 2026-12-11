@@ -1,0 +1,26 @@
+.mm{
+    display: flex;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+    align-items: center;
+}
+.mm1{
+    padding: 2px 30px;
+    border: none;
+    background-color: #FF7143;
+    border-radius: 10px;
+    height: 40px;
+    color: white;
+}
+.mm2{
+    display: flex;
+    gap: 40px;
+}
+.mm3{
+    color: #19191B;
+    margin-bottom: ;
+    border-bottom: 2px solid #5454D4; 
+    
+}
