@@ -123,3 +123,29 @@ color: #696871;
     color: #5454D4;
     background-color: white;
 }
+.mm15{
+    display: flex;
+    justify-content: space-evenly;
+    max-width: 1200px;
+    margin: auto;
+    margin-top: 150px;
+}
+.mm16{
+    gap: 20px;
+}
+.mm17{
+    margin-left: 30px;
+    align-items: center;
+}
+.mm18{
+    margin-left: -60px; 
+    font-family: sans-serif;
+font-weight: 400;
+font-size: 12px;
+leading-trim: NONE;
+line-height: 24px;
+letter-spacing: -0.5px;
+text-align: center;
+color: #696871;
+
+}
