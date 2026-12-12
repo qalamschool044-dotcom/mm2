@@ -86,3 +86,40 @@ color: white;
     max-width: 1200px;
     margin: auto;
 }
+
+
+.mm10{
+    display: flex;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: auto;
+    margin-top: 150px;
+}
+.mm11{
+    font-family: sans-serif;
+font-weight: 700;
+font-size: 40px;
+leading-trim: NONE;
+line-height: 57px;
+letter-spacing: -1.56px;
+
+}
+.mm12{
+    margin-top: 100px;
+    gap: 40px;
+}
+.mm13{
+    font-family: sans-serif;
+font-weight: 400;
+font-size: 15px;
+leading-trim: NONE;
+line-height: 30px;
+letter-spacing: -0.63px;
+color: #696871;
+
+}
+.mm14{
+    border: none;
+    color: #5454D4;
+    background-color: white;
+}
