@@ -77,3 +77,12 @@ color: white;
 
 
 
+.mm9{
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+    align-items: center;
+    margin-top: 50px;
+    max-width: 1200px;
+    margin: auto;
+}
